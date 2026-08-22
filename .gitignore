@@ -1,0 +1,11 @@
+# Raw datasets — see data/data_sources.md instead
+data/*.csv
+*.zip
+
+# Power BI / Office temp files
+*.pbix.lock
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
